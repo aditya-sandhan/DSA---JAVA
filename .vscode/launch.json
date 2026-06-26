@@ -6,6 +6,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "IsEven",
+            "request": "launch",
+            "mainClass": "IsEven",
+            "projectName": "DSA - JAVA_9272da32"
+        },
+        {
+            "type": "java",
             "name": "Average",
             "request": "launch",
             "mainClass": "Average",
