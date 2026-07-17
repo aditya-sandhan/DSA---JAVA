@@ -15,7 +15,7 @@ public class maxSubarraySum {
                 }
                 System.out.println(currSum);
                 if (maxSum < currSum){
-                    maxSum = currSum;
+                    maxSum = currSum; // updates the max value
                 }
             }
         }
