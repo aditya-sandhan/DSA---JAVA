@@ -19,10 +19,10 @@ public class maxSubarraySum {
                 }
             }
         }
-        System.out.println("Max of sum - "+ maxSum);
+        System.out.println("Max of sum: "+ maxSum);
     }
     public static void main(String[] args) {
-        int num[] = {2,4,6,8,10};
+        int num[] = {1,-2,6,-1,3};
         MaxSum(num);
     }
 }
